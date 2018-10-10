@@ -13,3 +13,8 @@ reference :
 ![img_20181010_171132](https://user-images.githubusercontent.com/39254430/46726934-07afb200-ccb2-11e8-92a0-d4c10d98a76a.jpg)
 ![img_20181010_171143](https://user-images.githubusercontent.com/39254430/46726935-08484880-ccb2-11e8-9c3e-c678831689e9.jpg)
 ![img_20181010_171149](https://user-images.githubusercontent.com/39254430/46726936-0aaaa280-ccb2-11e8-9f4a-897134216da4.jpg)
+
+## Understanding of Multi-gpu parallel frame
+Reference Link : 
+[1]http://www.open-open.com/lib/view/open1420699099203.html 
+[2]http://data.qq.com/article?id=1537
