@@ -16,5 +16,6 @@ reference :
 
 ## Understanding of Multi-gpu parallel frame
 Reference Link : 
+
 [1]http://www.open-open.com/lib/view/open1420699099203.html 
 [2]http://data.qq.com/article?id=1537
