@@ -53,3 +53,7 @@ and the repository exists.
  `git remote show`
  `git remote rm origin`
  `git remote add origin Jennychen66/pinerepo.git ` 
+
+4. git help wiki 
+
+https://help.github.com/articles/fetching-a-remote/ 
