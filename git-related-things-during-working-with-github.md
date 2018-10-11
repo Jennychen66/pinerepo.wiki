@@ -47,9 +47,9 @@ Please make sure you have the correct access rights
 and the repository exists.
 
 
- git remote remove origin
- git remote -v
+` git remote remove origin`
+ `git remote -v`
 
- git remote show
- git remote rm origin
- git remote add origin Jennychen66/pinerepo.git  
+ `git remote show`
+ `git remote rm origin`
+ `git remote add origin Jennychen66/pinerepo.git ` 
