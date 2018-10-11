@@ -1,0 +1,55 @@
+1. to get started with the git
+
+`sudo apt-get install git
+`
+
+2. create the new folder on your local machine 
+
+`mkdir pinerepo`
+
+`git init`
+
+3. create the ssh key 
+
+`git config --global user.name `
+
+`cd /usr/bin`
+
+`ssh-keygen`
+
+`cat ~/.ssh/id_rsa.pub`
+
+`ssh-add -l`
+
+`ssh-add ~/.ssh/id_rsa`
+
+4. when you have changes locally and want to push to the remote git branch 
+
+` git status`
+
+` git add .`
+
+`git commit -m 'monitoring the parameters during training of the model'`
+
+` git remote -v`
+
+` git fetch`
+
+`git pull`
+
+`git push -u origin master`
+
+
+> I met an error when running " git push origin master"
+fatal: 'Jennychen66/pinerepo.git' does not appear to be a git repository
+fatal: Could not read from remote repository.
+Please make sure you have the correct access rights
+and the repository exists.
+
+
+ git remote remove origin
+ git remote -v
+
+ git remote show
+ git remote rm origin
+ git remote add origin Jennychen66/pinerepo.git  
