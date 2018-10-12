@@ -20,4 +20,5 @@ What I need to do is:
 * > At the end of the training, you will got a model named mypilot
 2. Keras IO : https://keras.io/ 
 3. Donkeycar's project : https://github.com/tolgaijin/donkeycar , this is the source code , will be download automatically when running the command line : pip install -e .
-4. I'm using cpu version to train my model, and the files parameter which I'm monitoring :
+4. I'm using cpu version to train my model, and the files parameter which I'm monitoring 👍 
+You can find them in this repo: https://github.com/Jennychen66/pinerepo/tree/master/donkeycar 
