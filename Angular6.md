@@ -15,9 +15,13 @@ The command line to create a new project 👍
 `code .`
 
 `ng serve -o`
+
+`npm install @angular/animations@latest --save`
+`ng generate service data`
 ```
 
 https://fonts.googleapis.com/icon?family=Material+Icons
 https://fonts.googleapis.com/css?family=Montserrat:300,700
 https://material.io/tools/icons/?search=message&icon=message&style=round
 https://jsonplaceholder.typicode.com/
+https://www.youtube.com/watch?v=z4JUm0Bq9AM
