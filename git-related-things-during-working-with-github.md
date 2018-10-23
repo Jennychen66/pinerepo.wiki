@@ -57,3 +57,6 @@ and the repository exists.
 4. git help wiki 
 
 https://help.github.com/articles/fetching-a-remote/ 
+
+5. How to update the password of git repo
+![image](https://user-images.githubusercontent.com/39254430/47332544-2f3f4b00-d6b2-11e8-8747-9dd746f1d397.png)
