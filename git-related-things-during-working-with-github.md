@@ -60,3 +60,21 @@ https://help.github.com/articles/fetching-a-remote/
 
 5. How to update the password of git repo
 ![image](https://user-images.githubusercontent.com/39254430/47332544-2f3f4b00-d6b2-11e8-8747-9dd746f1d397.png)
+
++++++++++++++++++++++++++++++++++++++++++++++
+
+git command
+
++++++++++++++++++++
+
+
+`git commit -m "newly create "`
+`git status`
+`git cherry-pick 6b1abb352590d5e1885bc15ad8bdf57d34116507`
+`git checkout isilon-dev`
+`git show 6b1abb352590d5e1885bc15ad8bdf57d34116507`
+`git log`
+`git checkout master`
+`git checkout -b isilon-dev origin/master`
+`git remote add isilon-dev`
+`git push -u origin master -f`
