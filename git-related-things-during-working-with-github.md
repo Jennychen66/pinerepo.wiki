@@ -78,3 +78,6 @@ git command
 `git checkout -b isilon-dev origin/master`
 `git remote add isilon-dev`
 `git push -u origin master -f`
+
+
+* [how to delete remote branch](https://www.git-tower.com/learn/git/faq/delete-remote-branch) : `git push origin --delete revert-2-jenny-gui2`
